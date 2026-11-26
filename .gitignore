@@ -164,3 +164,23 @@ cython_debug/
 
 # vscode
 .vscode
+
+**/datasets/
+**/pretrained/
+**/checkpoints/
+**/outputs/
+runs/
+reproduction/
+wandb/
+**/.hydra/
+multirun/
+lightning_logs/
+
+*.ckpt
+*.pth
+*.pt
+*.torch
+*.npy
+*.npz
+*.lock
+*.tmp
